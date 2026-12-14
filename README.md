@@ -23,10 +23,10 @@ fieldmanual, once the Caldera server is running.
 |---|---|---|---|
 | IEC 104 - Station Interrogation | C_IC_NA_1 | Collection | T0861 Point & Tag Identification |
 | IEC 104 - Counter Interrogation | C_CI_NA_1 | Collection | T0861 Point & Tag Identification |
-| IEC 104 - Single Command | C_SC_NA_1 | Impair Process Control | T0855 Unauthorized Command Message |
-| IEC 104 - Double Command | C_DC_NA_1 | Impair Process Control | T0855 Unauthorized Command Message |
+| IEC 104 - Single Command | C_SC_NA_1 | Impair Process Control | T1692.001 Command Message |
+| IEC 104 - Double Command | C_DC_NA_1 | Impair Process Control | T1692.001 Command Message |
 | IEC 104 - Set Point Command | C_SE_NC_1 | Impair Process Control | T0836 Modify Parameter |
-| IEC 104 - Clock Synchronization | C_CS_NA_1 | Impair Process Control | T0855 Unauthorized Command Message |
+| IEC 104 - Clock Synchronization | C_CS_NA_1 | Impair Process Control | T1692.001 Command Message |
 
 ## Installation
 
