@@ -8,8 +8,8 @@
     used for breaker/switch control; an unauthorized double command can trip or
     close such devices on the outstation.
   tactic: impair-process-control
-  technique_id: T0855
-  technique_name: Unauthorized Command Message
+  technique_id: T1692.001
+  technique_name: Command Message
   executors:
   - platform: linux
     name: sh
